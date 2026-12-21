@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LeasingCar — лизинг авто, MTA Province #4</title>
+<meta name="claude:search" content="Зимняя страница организации LeasingCar на MTA Province #4. Каталог легковых автомобилей с ценами, первым взносом и ежедневным начислением, условия лизинга и ссылка на заявку.">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf2f8;--card:#fff;--ink:#112a45;--mute:#52708c;--ice:#0b6fae;--line:#c5dbeb;--sky:#cfe5f5;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1828;--card:#11253b;--ink:#e8f4fd;--mute:#93b1cb;--ice:#7fd0ff;--line:#24425f;--sky:#163456;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0a1828;--card:#11253b;--ink:#e8f4fd;--mute:#93b1cb;--ice:#7fd0ff;--line:#24425f;--sky:#163456;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito Sans",sans-serif}
+header{background:linear-gradient(var(--sky),var(--bg));text-align:center;padding:72px 16px 24px;position:relative}
+#top{position:absolute;top:16px;right:16px;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+a.btn[aria-current]{outline:3px solid var(--ice)}
+h1,h2,h3{font-family:"Russo One",sans-serif;font-weight:400;line-height:1.25}
+h1{font-size:clamp(2.4rem,9vw,4.6rem)}
+h2{font-size:1.7rem;margin:40px 0 14px}
+h3{font-size:1.05rem}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+button.btn{font:inherit;font-weight:700;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:8px 18px}
+button.main{background:var(--ice);color:var(--bg)}
+a.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:8px 18px;text-decoration:none;font-weight:700}
+a.main{background:var(--ice);color:var(--bg);border-color:var(--ice)}
+main{max-width:1040px;margin:auto;padding:0 16px 48px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+input{flex:1;min-width:180px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.car,.box{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--ice);border-radius:12px;padding:14px}
+.car b{display:block;color:var(--ice);font-size:1.3rem}
+.car p,.mute{color:var(--mute);font-size:.9rem}
+.box{max-width:760px;margin-bottom:12px}
+.box p,.box ol{margin-top:8px}
+.cover{height:80px;border-radius:8px;background:linear-gradient(120deg,var(--sky),var(--ice))}
+.prof{display:flex;gap:12px;align-items:flex-end;margin:-32px 0 8px 12px}
+#ava{width:88px;height:88px;flex:none;border-radius:12px;border:3px solid var(--card);background:var(--sky) center/cover;display:grid;place-items:center;font-size:2.2rem}
+.edit{display:grid;gap:8px;margin-top:8px}textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+#account .box{padding:0 20px 20px;overflow:hidden;border-radius:18px}
+#guest{padding-top:18px}
+#account .cover{height:150px;margin:0 -20px;border-radius:0;background:radial-gradient(circle,#fff 2px,transparent 3px) 0 0/47px 41px,radial-gradient(circle,#fff 1px,transparent 2px) 19px 23px/31px 37px,linear-gradient(155deg,transparent 68%,#dff1ff 69%),linear-gradient(205deg,transparent 62%,#b9def7 63%),linear-gradient(#0b3560,#2f86bd)}
+#account .prof{flex-direction:column;align-items:center;margin:-60px 0 14px;text-align:center}
+#account #ava{width:120px;height:120px;border-radius:50%;border:4px solid var(--card);box-shadow:0 0 0 3px var(--ice);font:2.8rem "Russo One",sans-serif;color:var(--ice)}
+#hello{font:700 1.6rem "Nunito Sans",sans-serif;overflow-wrap:anywhere}
+.rb{display:inline-block;margin-top:6px;padding:2px 14px;border-radius:20px;border:2px solid currentColor;font-weight:700;color:var(--rc);background:color-mix(in srgb,var(--rc) 12%,transparent)}
+[data-r]{--rc:light-dark(#4f6d8f,#a9c4e0)}
+[data-r="Директор"]{--rc:light-dark(#a16207,#ffd166)}
+[data-r="Зам. директора"]{--rc:light-dark(#7c3aed,#c4b5fd)}
+[data-r="Сотрудник организации"]{--rc:light-dark(#047857,#6ee7b7)}
+[data-r="Редактор"]{--rc:light-dark(#be185d,#f9a8d4)}
+[data-r]:not(.rb){color:var(--rc)}
+.box>p:has(.rb)+p{margin-top:12px}
+#plist .pc{height:56px;border-radius:8px;margin-bottom:-30px;background:linear-gradient(120deg,#0b3560,#2f86bd)}
+#user>p:first-of-type{text-align:center;color:var(--mute)}
+#info{margin:14px 0;padding:14px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+#links{text-align:center}
+#user details{margin:14px 0;border-top:1px solid var(--line);padding-top:12px}#user summary{cursor:pointer;font-weight:700;color:var(--ice)}
+#admin,#view{margin:14px 0;padding:14px;border:1px dashed var(--line);border-radius:12px}
+#plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+#plist .car{text-align:center;overflow-wrap:anywhere}
+.av{width:72px;height:72px;margin:0 auto 8px;border-radius:50%;background:var(--sky) center/cover;display:grid;place-items:center;font-size:1.8rem}
+#pview .box{padding:0 20px 20px;overflow:hidden;border-radius:18px}
+#pview .cover{height:150px;margin:0 -20px;border-radius:0;background:radial-gradient(circle,#fff 2px,transparent 3px) 0 0/47px 41px,radial-gradient(circle,#fff 1px,transparent 2px) 19px 23px/31px 37px,linear-gradient(155deg,transparent 68%,#dff1ff 69%),linear-gradient(205deg,transparent 62%,#b9def7 63%),linear-gradient(#0b3560,#2f86bd)}
+#pview .prof{flex-direction:column;align-items:center;margin:-60px 0 14px;text-align:center}
+#pview .bigav{width:120px;height:120px;border-radius:50%;border:4px solid var(--card);box-shadow:0 0 0 3px var(--ice);background:var(--sky) center/cover;display:grid;place-items:center;font:2.8rem "Russo One",sans-serif;color:var(--ice)}
+#pview h3{font:700 1.6rem "Nunito Sans",sans-serif;overflow-wrap:anywhere}
+#pview .about{white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0;padding:14px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+#pview .center{text-align:center;color:var(--mute)}
+#plist .car .btn{display:inline-block;margin-top:8px;cursor:pointer}
+.topics{max-width:760px}
+.tp{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ice);border-radius:12px;padding:12px 14px;margin:8px 0}
+.tp.hid,.tp.newt{border-style:dashed;border-left-style:solid}
+.tp summary{cursor:pointer}
+.meta{display:block;font-size:.85rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:0 8px;border-radius:12px;border:1px solid var(--line);color:var(--mute);vertical-align:middle}
+.tbody{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}
+.post{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.post .rb{font-size:.72rem;padding:0 8px;margin:0}
+.topics input[type=checkbox],#fbox input[type=checkbox]{min-width:0;flex:none}
+.fcat{display:flex;gap:14px;align-items:center}
+.topics .edit{margin:10px 0}
+.tp{transition:box-shadow .2s,transform .2s}
+.tp:not(.newt):not(.fcat):hover{box-shadow:0 4px 14px rgba(11,53,96,.12)}
+.tp>summary{display:flex;align-items:center;gap:12px;list-style:none}
+.tp>summary::-webkit-details-marker{display:none}
+.tp>summary::after{content:"▾";margin-left:auto;color:var(--mute);transition:transform .2s;flex:none}
+.tp[open]>summary::after{transform:rotate(180deg)}
+.tp.cls{border-left-color:var(--mute)}
+.newt>summary{font-weight:700;color:var(--ice)}
+.tmain{flex:1;min-width:0;overflow-wrap:anywhere}
+.chip{flex:none;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:14px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+.av2{width:38px;height:38px;flex:none;border-radius:50%;background:var(--sky) center/cover;display:grid;place-items:center;font:1rem "Russo One",sans-serif;color:var(--ice)}
+.post{display:flex;gap:10px;margin:12px 0;border-top:0;padding-top:0}
+.pb{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:4px 14px 14px 14px;padding:8px 12px}
+.post.op .pb{background:var(--sky)}
+.ph{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.pd{margin-left:auto;font-size:.8rem}
+.pb .tbody{margin:6px 0 0}
+.meta b{color:var(--ink)}
+.meta .rb{font-size:.72rem;padding:0 8px;margin:0}
+.fhero{display:flex;gap:16px;align-items:center;padding:22px;border-radius:18px;margin-bottom:16px;color:#fff;background:radial-gradient(circle,rgba(255,255,255,.7) 1px,transparent 2px) 0 0/37px 33px,linear-gradient(135deg,#0b3560,#2f86bd)}
+.fhero h3{font-size:1.5rem;color:#fff}
+.fhero .fdesc{margin:4px 0 0;opacity:.9}
+.ficon{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.7rem;background:var(--sky)}
+.fhero .ficon{background:rgba(255,255,255,.18);width:64px;height:64px;font-size:2.1rem}
+.fchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.fc{font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35)}
+.fcat{cursor:pointer}
+.fcat:hover,.fcat:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(11,53,96,.18)}
+.fcat:focus-visible{outline:3px solid var(--ice)}
+.fmain{display:flex;flex-direction:column;flex:1;min-width:0;overflow-wrap:anywhere}
+.fstat{display:flex;gap:16px;flex:none;text-align:center}
+.fstat span{display:flex;flex-direction:column;font-size:.75rem;color:var(--mute)}
+.fstat b{font-size:1.25rem;color:var(--ice)}
+.fcrumb{margin-bottom:10px;color:var(--mute)}
+button.link{font:inherit;font-weight:700;background:none;border:0;color:var(--ice);cursor:pointer;padding:0;text-decoration:underline}
+.ftools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.fempty{text-align:center;padding:36px 16px;border:2px dashed var(--line);border-radius:18px;color:var(--mute);margin-bottom:12px}
+.fempty .ficon{margin:0 auto 10px;width:72px;height:72px;font-size:2.4rem}
+#fbox .topics>h2{font-size:1.2rem;margin:20px 0 8px}
+#forum>#fbox{margin-top:28px}
+#fbox .topics{max-width:none}
+@media(max-width:520px){.fcat{flex-wrap:wrap}.fstat{width:100%;justify-content:flex-start}.fhero{padding:16px}}
+.trow{display:flex;align-items:center;gap:12px;cursor:pointer}
+.trow::after{content:"›";margin-left:auto;color:var(--mute);font-size:1.5rem;line-height:1;flex:none}
+.trow:hover,.trow:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(11,53,96,.18)}
+.trow:focus-visible{outline:3px solid var(--ice)}
+.tvhead{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.tvhead .tmain{font-size:1.1rem}
+#mform input[type=checkbox]{min-width:0;flex:none}
+[hidden]{display:none!important}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
+</style></head><body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header>
+<a class="btn" id="top" href="#account">Войти</a>
+<h1>❄ LeasingCar ❄</h1>
+<p>Автомобиль в лизинг на MTA Province #4</p>
+<nav><a class="btn" href="#cars">Автомобили</a><a class="btn" href="#calc">Калькулятор</a><a class="btn" href="#terms">Условия</a><a class="btn" href="#staff">Сотрудники</a><a class="btn" href="#forum">Форум</a><a class="btn main" href="#apply">Заявка</a><a class="btn" id="plink" href="#profiles" hidden>Профили</a><button class="btn" id="addm" hidden>＋ В меню</button><a class="btn" href="https://vk.ru/club244199754" target="_blank" rel="noopener">Мы ВКонтакте</a></nav>
+<div id="mform" class="edit" hidden style="max-width:480px;margin:14px auto 0;text-align:left">
+<input id="mt" placeholder="Название пункта меню" maxlength="30" aria-label="Название пункта меню">
+<textarea id="mx" rows="3" maxlength="2000" placeholder="Текст страницы (необязательно)" aria-label="Текст страницы"></textarea>
+<label><input type="checkbox" id="mh"> Скрыть: видят только директор и зам. директора</label>
+<button class="btn main" id="mc">Создать пункт</button><p class="mute" id="mer" aria-live="polite"></p></div>
+</header>
+<main>
+<section id="cars">
+<h2>Доступные транспортные средства</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+<select id="s" aria-label="Сортировка"><option value="1">Сначала дешевле</option><option value="-1">Сначала дороже</option></select>
+</div>
+<p class="mute" id="n"></p>
+<div id="list"></div>
+</section>
+<section id="calc">
+<h2>Калькулятор лизинга</h2>
+<div class="box">
+<div class="tools"><select id="car" aria-label="Автомобиль" style="width:100%"></select>
+<label for="days">Срок выплаты, дней</label><input id="days" type="number" min="1" step="1" value="20" inputmode="numeric">
+<input id="promo" placeholder="Промокод" aria-label="Промокод" autocomplete="off"></div>
+<p id="res" aria-live="polite"></p>
+</div>
+</section>
+<section id="terms">
+<h2>Условия лизинга</h2>
+<div class="box"><h3>Правила LeasingCar</h3><ol>
+<li>Если вы начинаете пользоваться услугами организации, значит, вы согласны со всеми её правилами.</li>
+<li>Если после получения автомобиля вы решаете отказаться от услуги, вы можете это сделать, но предоплата в таком случае не возвращается.</li>
+<li>Оплата по лизингу должна проходить не менее 1 раза в месяц.</li></ol></div>
+<div class="box"><h3>Как проходит получение автомобиля в лизинг?</h3><p>После выбора автомобиля вы заполняете анкету, затем с вами свяжется один из сотрудников организации для подтверждения.</p></div>
+<div class="box"><h3>Сколько нужно платить и когда можно получить автомобиль?</h3>
+<p>Перед получением автомобиля нужно внести предоплату 10% от его стоимости в автосалоне (не государственной цены, а именно цены автосалона).</p>
+<p>После этого авто выдаётся во временное владение со всеми возможностями. Автомобиль становится вашим, но не полностью — до полного погашения долга.</p>
+<p>Каждый день к основному долгу прибавляется процент от стоимости автомобиля в салоне:</p>
+<ol><li>0,3% — если авто стоит не более 10 000 000 ₽;</li><li>0,4% — если авто стоит от 10 000 000 до 20 000 000 ₽.</li></ol>
+<p>Платить нужно не менее 1 раза в месяц, конкретного дня и суммы платежа нет. Чем быстрее выплатите, тем меньше переплатите.</p></div>
+<div class="box"><h3>Пример: Chevrolet Camaro ZL1</h3>
+<p>Цена в автосалоне — 6 550 000 ₽, первоначальный взнос — 655 000 ₽. Если разделить выплату остатка на 20 дней, останется заплатить 6 288 000 ₽, после чего автомобиль полностью ваш. Если погасить лизинг быстрее, получится немного сэкономить.</p></div>
+</section>
+<section id="staff">
+<h2>Сотрудники</h2>
+<div class="box"><h3 style="font-family:'Nunito Sans',sans-serif;font-weight:700" data-r="Директор">Ernest_Salisbury</h3><p><span class="rb" data-r="Директор">Директор</span></p>
+<p style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn" href="https://vk.ru/topachalek" target="_blank" rel="noopener">ВКонтакте</a><a class="btn" href="https://forum.gtaprovince.ru/profile/393584-ernest_salisbury/" target="_blank" rel="noopener">Форумный аккаунт</a></p></div>
+<div class="box"><h3 style="font-family:'Nunito Sans',sans-serif;font-weight:700" data-r="Зам. директора">Francesco_Salisbury</h3><p><span class="rb" data-r="Зам. директора">Зам. директора</span></p>
+<p><a class="btn" href="https://vk.com/id677579442" target="_blank" rel="noopener">ВКонтакте</a></p></div>
+<div id="slist"></div>
+</section>
+<section id="forum">
+<div id="fbox"></div>
+</section>
+<section id="profiles">
+<h2>Все профили</h2>
+<div class="tools" id="ptools"><input id="pq" type="search" placeholder="Поиск по нику или логину" aria-label="Поиск профиля"></div>
+<div id="plist"></div>
+<div id="pview" hidden></div>
+</section>
+<section id="account">
+<h2>Личный кабинет</h2>
+<div class="box">
+<div id="guest"><div class="tools"><input id="login" placeholder="Логин" aria-label="Логин" autocomplete="username"><input id="pass" type="password" placeholder="Пароль (от 6 символов)" aria-label="Пароль" autocomplete="off">
+<input id="nick" placeholder="Ник (для регистрации)" aria-label="Ник" maxlength="30"></div>
+<p class="mute">Не используйте пароль от игры или форума. Аккаунт сохраняется только в этом браузере.</p>
+<p><button class="btn main" id="reg">Зарегистрироваться</button> <button class="btn" id="enter">Войти</button></p></div>
+<div id="user" hidden>
+<div class="cover"></div>
+<div class="prof"><div id="ava"></div><div><h3 id="hello"></h3><span class="rb" id="role"></span></div></div>
+<p>Дата регистрации: <b id="since"></b></p>
+<p id="info" style="white-space:pre-wrap;overflow-wrap:anywhere"></p>
+<p id="links"></p>
+<p style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center"><button class="btn main" id="avabtn">Сменить аватар</button><button class="btn" id="decbtn">Оформить профиль</button></p>
+<details id="settings"><summary>Редактировать профиль</summary>
+<div class="edit"><label>Аватар <input id="file" type="file" accept="image/*"></label>
+<input id="newnick" placeholder="Ник" aria-label="Изменить ник" maxlength="30">
+<label>Обложка <select id="covsel"><option value="">Зима</option><option value="aurora">Северное сияние</option><option value="sunset">Закат</option><option value="night">Звёздная ночь</option><option value="ice">Лёд</option></select></label>
+<label>Своя обложка <input id="covfile" type="file" accept="image/*"></label>
+<label>Цвет профиля <input id="accent" type="color"></label>
+<textarea id="about" rows="3" maxlength="300" placeholder="О себе" aria-label="О себе"></textarea>
+<input id="vk" placeholder="Ссылка на ВК (https://…)" aria-label="Ссылка на ВК">
+<input id="forum" placeholder="Ссылка на форумный аккаунт (https://…)" aria-label="Ссылка на форум">
+<button class="btn main" id="save">Сохранить</button></div></details>
+<div id="admin" class="edit" hidden>
+<h3>Выдача ролей</h3>
+<p class="mute">Откройте профиль игрока в списке аккаунтов ниже, чтобы выдать роль.</p>
+<label for="code">Чтобы роли увидели все, замените этим блоком список ROLES в файле сайта</label>
+<textarea id="code" rows="6" readonly></textarea>
+<h3>Модерация аккаунтов этого браузера</h3>
+<div id="users"></div>
+<div id="view" class="edit" hidden><h3 id="vn"></h3><p id="va" style="white-space:pre-wrap"></p>
+<select id="rr" aria-label="Роль"><option>Зам. директора</option><option>Сотрудник организации</option><option>Редактор</option><option value="">Клиент LeasingCar</option></select>
+<button class="btn main" id="give">Выдать роль</button></div></div>
+<p><button class="btn" id="out">Выйти</button></p></div>
+<p id="msg" aria-live="polite"></p>
+</div>
+</section>
+<section id="apply">
+<h2>Заявка на авто в лизинг</h2>
+<div class="box"><p>Выберите автомобиль и укажите его в анкете. Сотрудник свяжется с вами для подтверждения.</p>
+<p style="margin-top:16px"><a class="btn main" href="https://forms.gle/R7SuSADnFuU8gcZE7" target="_blank" rel="noopener">Заполнить анкету</a> <a class="btn" href="https://vk.ru/club244199754" target="_blank" rel="noopener">Мы ВКонтакте</a></p></div>
+</section>
+</main>
+<script>
+// название:цена салона в тыс. ₽
+const D=`Lada Largus:500;Mazda 3:500;Toyota Mark II Tourer V (90JZX):530;Chevrolet Niva:540;Lada 4x4 Urban:546.8;УАЗ Хантер:550;Chevrolet Cruze:560;УАЗ Патриот:565;Toyota Mark II Tourer V (100JZX):580;BMW 535i (E34):590;Volkswagen Golf IV:600;Nissan Leaf:605;Nissan Skyline GTS-T Type-M (R-32):615;УАЗ-2206 Буханка:620;Volkswagen Golf 2.0 TSI (VI):620;Toyota Chaser Tourer V (JZX100) Дорестайлинг:630;Toyota Chaser Tourer V (JZX100):650;УАЗ 3909:650;Nissan Stagea:690;Nissan 200SX:710;Honda Accord:710;Mazda RX-8:720;BMW 530d (E39):750;Mercedes-Benz E240 (W210):760;Ford Focus 3:825;Toyota Supra (A80):850;Lada Vesta:852.9;Volkswagen Polo:865;KIA Rio:879.9;Subaru Forester XT:880;Toyota Altezza RS200:900;Nissan Skyline GT-R V-spec (R34):915;Skoda Rapid 2020:933;Chevrolet Suburban:955;Subaru Forester (SG9):970;Jeep Grand Cherokee (ZJ):1000;Volvo 850 R:1000;Mazda RX-7 (FD):1090;BMW 750i (E38):1100;Mitsubishi Lancer Evolution IX MR:1100;Mercedes-Benz 600SEL (W140):1150;Subaru Impreza WRX STI:1200;Nissan 350Z:1300;Skoda Octavia:1380;KIA Optima SXL:1380;Subaru BRZ:1420;Mitsubishi Lancer Evolution X:1450;Land Rover Range Rover:1500;BMW X5 (E53):1550;Lada Vesta Sport:1650;Mercedes-Benz S600 (W220):1730;Audi A3 sedan:1750;Mercedes-Benz 560SEL (W126):1800;BMW 530d Touring (F11):2000;GMC Vandura:2000;Audi S4 (B8):2200;Chevrolet Tahoe LTZ:2340;Skoda Octavia RS:2400;Volkswagen Jetta:2450;Lexus IS 350 F:2500;Mercedes-Benz ML 63 AMG (W164):2550;Audi A4 Allroad quattro:2610;KIA Stinger GT:2610;KIA K5:2650;Volkswagen Touareg V8 TDI:2680;BMW M5 (E60):2735;Audi Q7 V12 TDI:2880;BMW M3 (E46):3000;Subaru WRX STI (VA):3000;Mercedes-Benz C63 AMG (W204):3025;BMW M3 (E92):3160;Mercedes-Benz S63 AMG (W221):3200;Toyota Land Cruiser Prado:3323;Volvo V60 Polestar:3400;BMW Z4:3500;Jeep Wrangler Rubicon:3600;Toyota Camry 3.5 (XV70):3800;Audi Q7 TDI:4015;BMW M4 (F82):4250;Maserati GranTurismo:4350;Mercedes-Benz CLS63 AMG (C218) Дорестайлинг:4400;Volvo XC90 T5:4465;Mercedes-Benz E63 S AMG (W212):4500;Ford Mustang Shelby GT500:4500;BMW M6 (F13):4600;BMW M5 (F10):4700;Mercedes-Benz CLS63 AMG (C218) Рестайлинг:4820;Jaguar F-Type R:5300;Volkswagen Multivan T6.1:5700;Mercedes-Benz C63 S Coupe AMG (W205):5900;Mercedes-Benz C200 (W206):6000;Toyota Land Cruiser 200 Executive Lounge:6010;Cadillac Escalade ESV:6015;Toyota Supra (A90):6100;BMW X5 M (F85):6210;Ford Mustang GT 2015:6350;Mercedes-Benz V300d (W447):6400;Dodge Challenger SRT Hellcat:6500;Hummer H2:6500;Chevrolet Camaro ZL1:6550;Audi A8 (D4):6600;Nissan 400Z:6700;Audi RS6 Avant (C7):6820;Toyota Tundra:7000;Chevrolet Corvette ZR1:7090;Range Rover Sport SVR:7285;Infiniti QX80:7450;Li L9:7500;Audi S8 Plus (D4):7882;BMW X6 M (F86):7885;Toyota Land Cruiser 300:7900;Lexus LX570:8315;BMW M4 (G82):8500;BMW M5 (F90):9240;Nissan GT-R (R35):9500;Jeep Grand Cherokee Trackhawk:9710;BMW M750Li xDrive (G12):9720;Mercedes-Benz E63 S AMG (W213):9867;Porsche 911 Carrera S (992):10000;Mercedes-Benz GLS63 AMG:10120;Mercedes-Maybach S650 (X222):10125;Audi RS6 Avant (C8):10500;Audi RS7 (C8):10600;Mercedes-Benz G65 AMG (W463):11000;Audi SQ8:11300;Porsche Cayenne Turbo:11625;Porsche Panamera Turbo:12230;Mercedes-Benz G500 (W464):12500;Mercedes-Benz E63 S (W213) рестайлинг:12500;Range Rover SVAutobiography:12830;BMW M5 (F90) LCI:13000;Porsche Taycan Turbo S:13500;BMW X7:13500;Porsche Panamera Turbo S Sport Turismo:13700;Mercedes-AMG GT 63 S 4MATIC+:13863;Mercedes-Benz GLE Coupe 450d:13900;Audi R8:14000;Tesla Model X Plaid:14000;Acura NSX:14300;Bentley Continental GT:14700;BMW X6 M (F96):14800;Mercedes-AMG GT R:15000;RAM TRX:15000;BMW X5 M (F95):15200;Range Rover (L460):15500;Tesla Model S Plaid:16000;BMW M8 Competition:17000;Ferrari 488 GTB:17350;Mercedes-Maybach S680 (W223):18000;Bentley Bentayga W12:18633`.split(';').map(x=>{const[n,p]=x.split(':');return{n,p:Math.round(p*1000)}});
+const f=v=>Math.round(v).toLocaleString('ru-RU')+' ₽';
+function draw(){
+const t=q.value.trim().toLowerCase();
+const a=D.filter(c=>c.n.toLowerCase().includes(t)).sort((x,y)=>(x.p-y.p)*s.value);
+n.textContent=a.length?'Найдено автомобилей: '+a.length:'Ничего не найдено. Попробуйте другое название.';
+list.innerHTML=a.map(c=>`<article class="car"><h3>${c.n}</h3><b>${f(c.p)}</b><p>Взнос 10%: ${f(c.p/10)}<br>В день: +${f(c.p*(c.p>1e7?4:3)/1000)}</p></article>`).join('')}
+q.oninput=s.onchange=draw;draw();
+[...D].sort((a,b)=>a.p-b.p||a.n.localeCompare(b.n,'ru')).forEach(c=>car.add(new Option(c.n+' — '+f(c.p),D.indexOf(c))));
+car.value=D.findIndex(c=>c.n==='Chevrolet Camaro ZL1');
+// промокоды: КОД: скидка на переплату в %
+const PROMO={ZIMA10:10};
+function calc(){
+const code=promo.value.trim().toUpperCase(),sale=Object.hasOwn(PROMO,code)?PROMO[code]:0;
+const p=D[car.value].p,d=Math.floor(+days.value);
+if(!(d>=1)){res.textContent='Введите срок: от 1 дня.';return}
+const r=p>1e7?4:3,first=p/10,rest=p-first,day=p*r/1000,full=day*d,extra=full*(1-sale/100);
+res.innerHTML=(code?(sale?`<b>Промокод применён: −${sale}% от переплаты (${f(full-extra)}). Укажите его в анкете.</b><br>`:`<b>Такого промокода нет.</b><br>`):'')+`Первоначальный взнос: <b>${f(first)}</b><br>Остаток долга: ${f(rest)}<br>Начисление в день (${r/10}%): ${f(day)}<br>Переплата за ${d} дн.: ${f(extra)}<br>Осталось выплатить после взноса: <b>${f(rest+extra)}</b><br>В среднем в день: ${f((rest+extra)/d)}<br>Всего за автомобиль: <b>${f(p+extra)}</b>`}
+car.onchange=days.oninput=promo.oninput=calc;calc();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const x=snow.getContext('2d'),F=Array.from({length:70},()=>[Math.random(),Math.random(),1+Math.random()*2]);
+(function step(){
+if(snow.width!==innerWidth||snow.height!==innerHeight){snow.width=innerWidth;snow.height=innerHeight}
+x.clearRect(0,0,snow.width,snow.height);x.fillStyle='rgba(150,200,240,.75)';
+for(const p of F){p[1]=(p[1]+p[2]/2500)%1;x.beginPath();x.arc(p[0]*snow.width,p[1]*snow.height,p[2],0,7);x.fill()}
+requestAnimationFrame(step)})()}
+
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch{return false}}};
+const hash=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+// РОЛИ: 'ник маленькими буквами':'роль'. Всем остальным — «Клиент LeasingCar»
+const ROLES={
+'topach228':'Директор',
+'francesco_salisbury':'Зам. директора',
+};
+let me='',prof={};
+const key=()=>'lc_prof_'+me.toLowerCase();
+function roles(){let l={};try{l=JSON.parse(store.get('lc_roles'))||{}}catch{}const r=Object.assign(Object.create(null),ROLES,l);for(const k in r)if(r[k]==='Директор')r[k]='';r.topach228='Директор';return r}
+function canRole(){const k=me.toLowerCase();return !!me&&(k==='topach228'||roles()[k]==='Зам. директора')}
+function panel(){
+const dir=me.toLowerCase()==='topach228';
+admin.hidden=!canRole();if(admin.hidden){view.hidden=true;return}
+code.hidden=document.querySelector('label[for=code]').hidden=!dir;
+const ed=document.getElementById('ed');if(ed)ed.hidden=!dir;
+const all=roles();
+code.value='const ROLES='+JSON.stringify(Object.fromEntries(Object.entries(all).filter(e=>e[1])),null,1)+';';
+users.textContent='';
+let keys=[];try{keys=Object.keys(localStorage).filter(k=>k.startsWith('lc_user_'))}catch{}
+for(const key of keys){
+const nick=key.slice(8),row=document.createElement('p');
+let pn='';try{pn=JSON.parse(store.get('lc_prof_'+nick)).nick||''}catch{}
+row.textContent=(pn?pn+' (логин '+nick+')':nick)+' — '+(all[nick]||'Клиент')+' ';
+const o=document.createElement('button');o.className='btn';o.textContent='Профиль';o.onclick=()=>openProfile(nick);row.append(o,' ');
+if(dir&&nick!=='topach228'){const b=document.createElement('button');b.className='btn';b.textContent='Удалить';let sure=false;
+b.onclick=()=>{if(!sure){sure=true;b.textContent='Точно удалить?';return}
+try{localStorage.removeItem(key);localStorage.removeItem('lc_prof_'+nick)}catch{}panel()};row.append(b)}
+users.append(row)}}
+let seen='';
+function openProfile(nick){seen=nick;let p={};try{p=JSON.parse(store.get('lc_prof_'+nick))||{}}catch{}
+view.hidden=false;vn.textContent=(p.nick||nick)+' — '+(roles()[nick]||'Клиент LeasingCar');
+va.textContent='Дата регистрации: '+(p.since||'—')+'\n'+(p.about||'О себе ничего не указано.');rr.value=roles()[nick]||'';rr.hidden=give.hidden=nick==='topach228'}
+give.onclick=()=>{if(!canRole()||!seen||seen==='topach228')return;
+let l={};try{l=JSON.parse(store.get('lc_roles'))||{}}catch{}
+l[seen]=rr.value.trim();
+const ok=store.set('lc_roles',JSON.stringify(l));msg.textContent=ok?'Роль сохранена в этом браузере.':'Не удалось сохранить роль.';paint();openProfile(seen)};
+function staffMenu(){
+const ok=!!me;plink.hidden=!ok;plist.textContent='';if(!ok){pview.hidden=true;plist.hidden=ptools.hidden=false;return}
+const qq=pq.value.trim().toLowerCase();
+let keys=[];try{keys=Object.keys(localStorage).filter(k=>k.startsWith('lc_user_'))}catch{}
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+for(const key of keys){
+const login=key.slice(8);let p={};try{p=JSON.parse(store.get('lc_prof_'+login))||{}}catch{}
+if(qq&&!(login.toLowerCase().includes(qq)||String(p.nick||'').toLowerCase().includes(qq)))continue;
+const card=el('article','','car'),av=el('div','','av'),name=p.nick||login;
+if(String(p.ava).startsWith('data:image/'))av.style.backgroundImage=`url(${p.ava})`;else av.textContent=name[0].toUpperCase();
+const badge=el('span',roles()[login]||'Клиент LeasingCar','rb'),top=el('div','','pc');badge.dataset.r=badge.textContent;cover(top,p);
+if(isColor(p.color)){card.style.borderTopColor=p.color;av.style.boxShadow='0 0 0 3px '+p.color}
+card.append(top,av,(()=>{const h=el('h3',name);h.dataset.r=badge.textContent;return h})(),badge,el('p','Логин: '+login),el('p','Регистрация: '+(p.since||'—')));
+if(p.about)card.append(el('p',p.about));
+for(const[u,t]of[[p.vk,'ВКонтакте'],[p.forum,'Форум']])if(String(u).startsWith('https://')){const a=el('a',t,'btn');a.href=u;a.target='_blank';a.rel='noopener';card.append(a,' ')}
+const ob=el('button','Открыть профиль','btn main');ob.onclick=()=>openOther(login);card.append(ob);
+plist.append(card)}
+if(!plist.children.length)plist.append(el('p','Профили не найдены.','mute'))}
+const mk=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+pq.oninput=staffMenu;
+function openOther(login){
+let p={};try{p=JSON.parse(store.get('lc_prof_'+login))||{}}catch{}
+const name=p.nick||login,c=isColor(p.color)?p.color:'';
+const box=mk('div','','box'),cv=mk('div','','cover'),pr=mk('div','','prof'),av=mk('div','','bigav');
+cover(cv,p);
+if(isPic(p.ava))av.style.backgroundImage=`url(${p.ava})`;else av.textContent=name[0].toUpperCase();
+if(c){av.style.boxShadow='0 0 0 3px '+c;box.style.borderTopColor=c}
+const h=mk('h3',name);const rb=mk('span',roles()[login.toLowerCase()]||'Клиент LeasingCar','rb');rb.dataset.r=rb.textContent;h.dataset.r=rb.textContent;
+const hd=mk('div');hd.append(h,rb);pr.append(av,hd);
+const back=mk('button','← Ко всем профилям','btn');back.onclick=()=>{pview.hidden=true;plist.hidden=ptools.hidden=false;scrollTo(0,0)};
+box.append(cv,pr,mk('p','Логин: '+login,'center'),mk('p','Дата регистрации: '+(p.since||'—'),'center'),mk('p',p.about||'О себе пока ничего не указано.','about'));
+const lk=mk('p','','center');
+for(const[u,t]of[[p.vk,'ВКонтакте'],[p.forum,'Форумный аккаунт']])if(String(u).startsWith('https://')){const a=mk('a',t,'btn');a.href=u;a.target='_blank';a.rel='noopener';lk.append(a,' ')}
+if(lk.children.length)box.append(lk);
+if(me.toLowerCase()===login.toLowerCase())box.append(mk('p','Это ваш профиль. Редактировать его можно в личном кабинете.','center'));
+const bw=mk('p');bw.append(back);
+pview.textContent='';pview.append(bw,box);
+plist.hidden=ptools.hidden=true;pview.hidden=false;scrollTo(0,0)}
+const COVERS={'':'',aurora:'linear-gradient(120deg,#08243a,#17a589 45%,#5b4bb7)',sunset:'linear-gradient(#3b2a6b,#d9637a 60%,#ffc27a)',night:'radial-gradient(circle,#fff 1px,transparent 2px) 0 0/29px 31px #0b1026',ice:'linear-gradient(135deg,#e8f7ff,#7ec8f2,#2f86bd)'};
+const isPic=v=>String(v).startsWith('data:image/'),isColor=v=>/^#[0-9a-f]{6}$/i.test(v);
+function cover(el,p){el.style.background=isPic(p.covimg)?`url(${p.covimg}) center/cover`:COVERS[p.cov]||''}
+function decorate(){const c=isColor(prof.color)?prof.color:'';
+cover(document.querySelector('#account .cover'),prof);
+ava.style.boxShadow=c?'0 0 0 3px '+c:'';ava.closest('.box').style.borderTopColor=c;
+covsel.value=prof.cov||'';accent.value=c||'#0b6fae'}
+avabtn.onclick=()=>file.click();
+decbtn.onclick=()=>{settings.open=true;settings.scrollIntoView()};
+covsel.onchange=()=>{prof.cov=covsel.value;delete prof.covimg;keep()};
+accent.onchange=()=>{prof.color=accent.value;keep()};
+covfile.onchange=()=>{const src=covfile.files[0];if(!src)return;
+const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{
+const c=document.createElement('canvas');c.width=640;c.height=200;
+const k=Math.max(640/i.width,200/i.height);c.getContext('2d').drawImage(i,(640-i.width*k)/2,(200-i.height*k)/2,i.width*k,i.height*k);
+prof.covimg=c.toDataURL('image/jpeg',.8);keep()};
+i.onerror=()=>msg.textContent='Не получилось открыть картинку.';i.src=r.result};r.readAsDataURL(src)};
+function paint(){
+hello.textContent=prof.nick||me;document.getElementById('top').textContent=prof.nick||me;newnick.value=prof.nick||'';const k=me.toLowerCase();role.textContent=roles()[k]||'Клиент LeasingCar';role.dataset.r=role.textContent;hello.dataset.r=role.textContent;panel();staffMenu();decorate();since.textContent=prof.since;info.textContent=prof.about||'О себе пока ничего не указано.';
+about.value=prof.about||'';vk.value=prof.vk||'';forum.value=prof.forum||'';
+ava.textContent=prof.ava?'':(prof.nick||me)[0].toUpperCase();ava.style.backgroundImage=prof.ava?`url(${prof.ava})`:'';
+links.textContent='';
+for(const[u,t]of[[prof.vk,'ВКонтакте'],[prof.forum,'Форумный аккаунт']])if(u){const a=document.createElement('a');a.className='btn';a.href=u;a.target='_blank';a.rel='noopener';a.textContent=t;links.append(a,' ')}}
+function show(name){me=name||'';document.getElementById('top').textContent=me||'Войти';guest.hidden=!!me;user.hidden=!me;if(!me){staffMenu();renderAll();return}
+try{prof=JSON.parse(store.get(key()))||{}}catch{prof={}}
+if(!prof.since){prof.since=new Date().toLocaleDateString('ru-RU');store.set(key(),JSON.stringify(prof))}
+paint();renderAll()}
+function keep(){msg.textContent=store.set(key(),JSON.stringify(prof))?'Профиль сохранён.':'Не удалось сохранить профиль.';paint()}
+save.onclick=()=>{const ok=u=>!u||u.startsWith('https://');
+const v=vk.value.trim(),w=forum.value.trim();
+if(!ok(v)||!ok(w)){msg.textContent='Ссылка должна начинаться с https://';return}
+Object.assign(prof,{nick:newnick.value.trim(),about:about.value.trim(),vk:v,forum:w});keep()};
+file.onchange=()=>{const src=file.files[0];if(!src)return;
+const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{
+const c=document.createElement('canvas'),m=Math.min(i.width,i.height);c.width=c.height=160;
+c.getContext('2d').drawImage(i,(i.width-m)/2,(i.height-m)/2,m,m,0,0,160,160);prof.ava=c.toDataURL('image/jpeg',.85);keep()};
+i.onerror=()=>msg.textContent='Не получилось открыть картинку.';i.src=r.result};r.readAsDataURL(src)};
+// ===== Темы (как на форуме) в каждом разделе =====
+document.querySelectorAll('main>section').forEach(sec=>{if(sec.id==='forum')return;const d=document.createElement('div');d.className='topics';d.dataset.sec=sec.id;sec.append(d)});
+const isStaff=()=>canRole();
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const fmt=n=>new Date(+n||0).toLocaleString('ru-RU',{dateStyle:'short',timeStyle:'short'});
+const nickOf=l=>{try{return JSON.parse(store.get('lc_prof_'+String(l).toLowerCase())).nick||l}catch{return l}};
+const roleOf=l=>roles()[String(l).toLowerCase()]||'Клиент LeasingCar';
+const lastTs=t=>Array.isArray(t.posts)&&t.posts.length?t.posts[t.posts.length-1].ts:t.ts;
+const loadT=()=>{try{const a=JSON.parse(store.get('lc_topics'));return Array.isArray(a)?a:[]}catch{return[]}};
+let openT=new Set(),tnote=null;
+function act(sec,fn){const a=loadT();fn(a);
+tnote=store.set('lc_topics',JSON.stringify(a))?null:{sec,t:'Не удалось сохранить: память браузера недоступна или заполнена.'};renderTopics()}
+function renderTopics(){
+const st=isStaff(),all=loadT();
+document.querySelectorAll('.topics').forEach(box=>{
+const sec=box.dataset.sec;box.textContent='';
+const list=all.filter(t=>t&&t.sec===sec&&(st||!t.hidden)).sort((x,y)=>lastTs(y)-lastTs(x));
+const fc=sec.startsWith('forum-')?loadF().find(c=>c.id===sec.slice(6)):null,canNew=st;
+if(!list.length&&!canNew&&!fc)return;
+const headOf=(t,ps)=>{const mn=mk('span','','tmain');mn.append(mk('b',String(t.title||'Без названия')));
+if(t.hidden)mn.append(' ',mk('span','🔒 Скрыта','tag'));
+if(t.closed)mn.append(' ',mk('span','Закрыта','tag'));
+const ma=mk('span','','mute meta'),ar=mk('span',roleOf(t.author),'rb');ar.dataset.r=ar.textContent;const an=mk('b',nickOf(t.author));an.dataset.r=ar.textContent;
+ma.append('Создал: ',an,' ',ar,' · '+fmt(t.ts)+(ps.length?' · последний ответ: '+fmt(lastTs(t)):''));mn.append(ma);
+return[avOf(t.author),mn,mk('span','💬 '+ps.length,'chip')]};
+const fillTopic=(d,t,ps)=>{
+if(t.hidden)d.append(mk('p','Тема скрыта: её видят только директор и зам. директора.','mute'));
+d.append(postEl(t.author,t.ts,t.body,true));
+for(const p of ps)d.append(postEl(p.author,p.ts,p.text,false));
+if(!me)d.append(mk('p','Чтобы писать в темах, войдите в личном кабинете.','mute'));
+else if(t.closed)d.append(mk('p','🔒 Тема закрыта для обсуждения.','mute'));
+else{const f=mk('div','','edit'),tx=mk('textarea'),b=mk('button','Отправить','btn main');
+tx.rows=3;tx.maxLength=1000;tx.placeholder='Ваше сообщение';tx.setAttribute('aria-label','Ваше сообщение');
+b.onclick=()=>{const x=tx.value.trim();if(!x||!me)return;
+act(sec,a=>{const q=a.find(z=>z&&z.id===t.id);if(q&&!q.closed&&(!q.hidden||isStaff())){if(!Array.isArray(q.posts))q.posts=[];q.posts.push({author:me.toLowerCase(),text:x,ts:Date.now()})}})};
+f.append(tx,b);d.append(f)}
+if(st){const c=mk('p','','ftools');
+const tog=(txt,key)=>{const b=mk('button',txt,'btn');b.onclick=()=>act(sec,a=>{if(!isStaff())return;const q=a.find(z=>z&&z.id===t.id);if(q)q[key]=!q[key]});return b};
+const del=mk('button','Удалить тему','btn');let sure=false;
+del.onclick=()=>{if(!sure){sure=true;del.textContent='Точно удалить?';return}
+act(sec,a=>{if(!isStaff())return;const i=a.findIndex(z=>z&&z.id===t.id);if(i>=0)a.splice(i,1)});openT.delete(t.id)};
+c.append(tog(t.hidden?'Показать всем':'Скрыть от обычных','hidden'),tog(t.closed?'Открыть обсуждение':'Закрыть обсуждение','closed'),del);d.append(c)}};
+if(fc&&ftopic){const t=list.find(z=>z.id===ftopic);
+if(t){const ps=Array.isArray(t.posts)?t.posts:[],d=mk('div','','tp tview'),hd=mk('div','','tvhead'),bk=mk('button','← К списку тем','btn');
+bk.onclick=()=>{ftopic='';fshow();scrollTo(0,0)};
+if(tnote&&tnote.sec===sec)box.append(mk('p',tnote.t,'mute'));
+hd.append(...headOf(t,ps));d.append(hd);fillTopic(d,t,ps);
+const bp=mk('p');bp.append(bk);box.append(bp,d);return}
+ftopic=''}
+box.append(mk('h2','Темы'));
+if(tnote&&tnote.sec===sec)box.append(mk('p',tnote.t,'mute'));
+if(canNew){
+const d=mk('details','','tp newt'),f=mk('div','','edit'),er=mk('p','','mute');
+const ti=mk('input');ti.placeholder='Название темы';ti.maxLength=80;ti.setAttribute('aria-label','Название темы');
+const tx=mk('textarea');tx.rows=4;tx.maxLength=2000;tx.placeholder='Текст темы';tx.setAttribute('aria-label','Текст темы');
+const lb=mk('label'),cb=mk('input');cb.type='checkbox';lb.append(cb,' Скрыть: видят только директор и зам. директора');
+const b=mk('button','Создать тему','btn main');
+b.onclick=()=>{const t=ti.value.trim(),x=tx.value.trim();
+if(!t||!x){er.textContent='Укажите название и текст темы.';return}
+if(!isStaff())return;
+act(sec,a=>a.push({id:uid(),sec,title:t,body:x,author:me.toLowerCase(),ts:Date.now(),hidden:cb.checked,closed:false,posts:[]}))};
+f.append(ti,tx,...(st?[lb]:[]),b,er);d.append(mk('summary','+ Создать тему'),f);box.append(d)}
+else if(fc)box.append(mk('p','Темы в этом разделе создают только директор и зам. директора. Отвечать в темах могут все вошедшие.','mute'));
+if(fc&&!list.length)box.append(mk('p','Тем пока нет.','mute'));
+for(const t of list){const ps=Array.isArray(t.posts)?t.posts:[];
+if(fc){const row=mk('div','','tp trow'+(t.hidden?' hid':'')+(t.closed?' cls':''));row.append(...headOf(t,ps));
+row.tabIndex=0;row.setAttribute('role','button');
+const go=()=>{ftopic=t.id;fshow();scrollTo(0,0)};row.onclick=go;
+row.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};box.append(row);continue}
+const d=mk('details','','tp'+(t.hidden?' hid':'')+(t.closed?' cls':'')),sm=mk('summary');
+d.open=openT.has(t.id);d.ontoggle=()=>{d.open?openT.add(t.id):openT.delete(t.id)};
+sm.append(...headOf(t,ps));d.append(sm);fillTopic(d,t,ps);
+box.append(d)}})}
+
+// ===== Свои пункты меню (создают директор и зам) =====
+const loadM=()=>{try{const a=JSON.parse(store.get('lc_menu'));return Array.isArray(a)?a.filter(m=>m&&/^page-[a-z0-9]+$/.test(m.id)):[]}catch{return[]}};
+function actM(fn,after){const a=loadM();fn(a);const ok=store.set('lc_menu',JSON.stringify(a));
+renderAll();mer.textContent=ok?'':'Не удалось сохранить пункт меню: память браузера недоступна или заполнена.';if(ok&&after)after()}
+function renderMenu(){
+const st=isStaff(),navEl=document.querySelector('header nav'),main=document.querySelector('main');
+navEl.querySelectorAll('.cn').forEach(e=>e.remove());document.querySelectorAll('section.cust').forEach(e=>e.remove());
+addm.hidden=!st;if(!st)mform.hidden=true;
+for(const m of loadM()){
+if(m.hidden&&!st)continue;
+const title=String(m.title||'Без названия');
+const a=mk('a',(m.hidden?'🔒 ':'')+title,'btn cn');a.href='#'+m.id;navEl.insertBefore(a,addm);
+const sec=mk('section','','cust');sec.id=m.id;sec.append(mk('h2',title));
+if(m.hidden)sec.append(mk('p','Пункт скрыт: его видят только директор и зам. директора.','mute'));
+if(m.text){const b=mk('div','','box');b.append(mk('p',String(m.text),'tbody'));sec.append(b)}
+if(st){const c=mk('p'),h=mk('button',m.hidden?'Показать всем':'Скрыть от обычных','btn'),x=mk('button','Удалить пункт меню','btn');let sure=false;
+h.onclick=()=>actM(a=>{if(!isStaff())return;const q=a.find(z=>z.id===m.id);if(q)q.hidden=!q.hidden});
+x.onclick=()=>{if(!sure){sure=true;x.textContent='Точно удалить пункт и все его темы?';return}
+if(!isStaff())return;
+store.set('lc_topics',JSON.stringify(loadT().filter(z=>z&&z.sec!==m.id)));
+actM(a=>{const i=a.findIndex(z=>z.id===m.id);if(i>=0)a.splice(i,1)},()=>{location.hash='#cars'})};
+c.append(h,' ',x);sec.append(c)}
+const tb=mk('div','','topics');tb.dataset.sec=m.id;sec.append(tb);main.append(sec)}
+route()}
+function renderAll(){renderMenu();renderForum();renderTopics();renderStaffList()}
+addm.onclick=()=>{mform.hidden=!mform.hidden};
+mc.onclick=()=>{const t=mt.value.trim();if(!t){mer.textContent='Введите название пункта.';return}if(!isStaff())return;
+const id='page-'+uid();
+actM(a=>a.push({id,title:t,text:mx.value.trim(),hidden:mh.checked,ts:Date.now()}),()=>{mt.value=mx.value='';mh.checked=false;mform.hidden=true;mer.textContent='';location.hash='#'+id})};
+
+// ===== Форум: разделы и темы =====
+const loadF=()=>{try{const a=JSON.parse(store.get('lc_forum'));if(Array.isArray(a))return a.filter(c=>c&&/^[a-z0-9]+$/.test(c.id))}catch{}return[]};
+// однократная очистка: прежние разделы и темы форума удаляются
+if(!store.get('lc_forum_v2')){store.set('lc_forum','[]');store.set('lc_topics',JSON.stringify(loadT().filter(t=>t&&!String(t.sec).startsWith('forum-'))));store.set('lc_forum_v2','1')}
+let fcat='',fnote='',ftopic='';
+const fshow=()=>{renderForum();renderTopics()};
+function actF(fn,after){const a=loadF();fn(a);const ok=store.set('lc_forum',JSON.stringify(a));
+fnote=ok?'':'Не удалось сохранить: память браузера недоступна или заполнена.';if(ok&&after)after();renderAll()}
+const profOf=l=>{try{return JSON.parse(store.get('lc_prof_'+String(l).toLowerCase()))||{}}catch{return{}}};
+function avOf(login){const p=profOf(login),n=String(p.nick||login||'?'),a=mk('span',isPic(p.ava)?'':n[0].toUpperCase(),'av2');
+if(isPic(p.ava))a.style.backgroundImage=`url(${p.ava})`;if(isColor(p.color))a.style.boxShadow='0 0 0 2px '+p.color;return a}
+function postEl(login,ts,text,op){const w=mk('div','','post'+(op?' op':'')),bb=mk('div','','pb'),h=mk('div','','ph'),r=mk('span',roleOf(login),'rb');r.dataset.r=r.textContent;
+const nk=mk('b',nickOf(login));nk.dataset.r=r.textContent;
+h.append(nk,r,...(op?[mk('span','Автор темы','tag')]:[]),mk('span',fmt(ts),'mute pd'));bb.append(h,mk('p',String(text||''),'tbody'));w.append(avOf(login),bb);return w}
+function renderForum(){
+const st=isStaff(),box=document.getElementById('fbox'),all=loadT(),cats=loadF().filter(c=>st||!c.hidden);
+box.textContent='';
+if(fnote)box.append(mk('p',fnote,'mute'));
+const stat=c=>{const l=all.filter(t=>t&&t.sec==='forum-'+c.id&&(st||!t.hidden));return{n:l.length,m:l.reduce((a,t)=>a+(Array.isArray(t.posts)?t.posts.length:0),0),last:l.length?Math.max(...l.map(lastTs)):0}};
+const icon=c=>String(c.icon||'💬').slice(0,8);
+const cur=cats.find(c=>c.id===fcat);
+if(cur){
+const s=stat(cur),bc=mk('p','','fcrumb'),back=mk('button','Форум','link');back.onclick=()=>{fcat='';ftopic='';renderForum();scrollTo(0,0)};
+const tt=ftopic&&all.find(z=>z&&z.id===ftopic&&z.sec==='forum-'+cur.id&&(st||!z.hidden));
+if(tt){const up=mk('button',cur.title,'link');up.onclick=()=>{ftopic='';fshow();scrollTo(0,0)};
+bc.append(back,' › ',up,' › ',mk('span',String(tt.title||'Без названия')));box.append(bc);
+const tb0=mk('div','','topics');tb0.dataset.sec='forum-'+cur.id;box.append(tb0);return}
+bc.append(back,' › ',mk('span',cur.title));
+const hero=mk('div','','fhero'),ht=mk('div'),chips=mk('p','','fchips');
+chips.append(mk('span','Тем: '+s.n,'fc'),mk('span','Сообщений: '+s.m,'fc'),mk('span','Темы создают директор и зам','fc'));
+if(cur.hidden)chips.append(mk('span','🔒 Скрыт','fc'));
+ht.append(mk('h3',cur.title),mk('p',cur.desc||'','fdesc'),chips);hero.append(mk('span',icon(cur),'ficon'),ht);
+box.append(bc,hero);
+if(st){const c=mk('p','','ftools'),mkb=(t,fn)=>{const b=mk('button',t,'btn');b.onclick=fn;return b};
+const flip=k=>()=>actF(a=>{if(!isStaff())return;const q=a.find(z=>z.id===cur.id);if(q)q[k]=!q[k]});
+const x=mk('button','Удалить раздел','btn');let sure=false;
+x.onclick=()=>{if(!sure){sure=true;x.textContent='Точно удалить раздел и все его темы?';return}if(!isStaff())return;
+store.set('lc_topics',JSON.stringify(loadT().filter(z=>z&&z.sec!=='forum-'+cur.id)));
+actF(a=>{const i=a.findIndex(z=>z.id===cur.id);if(i>=0)a.splice(i,1)},()=>{fcat='';ftopic=''})};
+c.append(mkb(cur.hidden?'Показать всем':'Скрыть раздел',flip('hidden')),x);box.append(c)}
+const tb=mk('div','','topics');tb.dataset.sec='forum-'+cur.id;box.append(tb);return}
+const ss=cats.map(stat),tot=ss.reduce((a,x)=>({n:a.n+x.n,m:a.m+x.m}),{n:0,m:0});
+const hero=mk('div','','fhero'),ht=mk('div'),chips=mk('p','','fchips');
+chips.append(mk('span','Разделов: '+cats.length,'fc'),mk('span','Тем: '+tot.n,'fc'),mk('span','Сообщений: '+tot.m,'fc'));
+ht.append(mk('h3','Форум LeasingCar'),mk('p','Обсуждения, вопросы и новости организации','fdesc'),chips);hero.append(mk('span','🗂️','ficon'),ht);box.append(hero);
+if(!cats.length){const e=mk('div','','fempty');e.append(mk('span','🗂️','ficon'),mk('p',st?'Форум пока пуст. Создайте первый раздел ниже.':'Форум пока пуст. Разделы появятся позже.'));box.append(e)}
+cats.forEach((c,i)=>{const s=ss[i],d=mk('div','','tp fcat'+(c.hidden?' hid':'')),l=mk('div','','fmain'),top=mk('span');
+top.append(mk('b',c.title));
+if(c.hidden)top.append(' ',mk('span','🔒 Скрыт','tag'));
+l.append(top);if(c.desc)l.append(mk('span',c.desc,'mute meta'));
+if(s.last)l.append(mk('span','Последнее сообщение: '+fmt(s.last),'mute meta'));
+const stt=mk('div','','fstat');for(const[n,t]of[[s.n,'тем'],[s.m,'сообщений']]){const e=mk('span');e.append(mk('b',String(n)),t);stt.append(e)}
+d.append(mk('span',icon(c),'ficon'),l,stt);
+d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label','Открыть раздел '+c.title);
+const go=()=>{fcat=c.id;ftopic='';fshow();scrollTo(0,0)};d.onclick=go;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+box.append(d)});
+if(st){const d=mk('details','','tp newt'),f=mk('div','','edit'),er=mk('p','','mute'),ti=mk('input'),ic=mk('input'),ds=mk('input'),b=mk('button','Создать раздел','btn main');
+ti.placeholder='Название раздела';ti.maxLength=40;ti.setAttribute('aria-label','Название раздела');
+ic.placeholder='Значок (эмодзи), например 💬';ic.maxLength=8;ic.setAttribute('aria-label','Значок раздела');
+ds.placeholder='Описание (необязательно)';ds.maxLength=120;ds.setAttribute('aria-label','Описание раздела');
+b.onclick=()=>{const t=ti.value.trim();if(!t){er.textContent='Введите название раздела.';return}if(!isStaff())return;
+actF(a=>a.push({id:'c'+uid(),title:t,desc:ds.value.trim(),icon:ic.value.trim()||'💬',hidden:false}))};
+f.append(ti,ic,ds,b,er);d.append(mk('summary','+ Создать раздел форума'),f);box.append(d)}}
+// ===== Сотрудники: добавляют директор и зам =====
+const loadS=()=>{try{const a=JSON.parse(store.get('lc_staff'));return Array.isArray(a)?a.filter(m=>m&&m.id):[]}catch{return[]}};
+let snote='';
+function actS(fn){const a=loadS();fn(a);snote=store.set('lc_staff',JSON.stringify(a))?'':'Не удалось сохранить: память браузера недоступна или заполнена.';renderStaffList()}
+function renderStaffList(){
+const st=isStaff(),box=document.getElementById('slist');box.textContent='';
+if(snote)box.append(mk('p',snote,'mute'));
+for(const m of loadS()){
+const c=mk('div','','box'),h=mk('h3',String(m.name||'Без имени'));
+h.style.cssText="font-family:'Nunito Sans',sans-serif;font-weight:700";
+const rl0=String(m.role||'Сотрудник'),rp=mk('p'),rb0=mk('span',rl0,'rb');rb0.dataset.r=rl0;h.dataset.r=rl0;rp.append(rb0);c.append(h,rp);
+const ln=mk('p');ln.style.cssText='display:flex;flex-wrap:wrap;gap:8px';
+for(const[u,t]of[[m.vk,'ВКонтакте'],[m.forum,'Форумный аккаунт']])if(String(u).startsWith('https://')){const a=mk('a',t,'btn');a.href=u;a.target='_blank';a.rel='noopener';ln.append(a)}
+if(ln.children.length)c.append(ln);
+if(st){const x=mk('button','Удалить','btn'),p=mk('p');let sure=false;
+x.onclick=()=>{if(!sure){sure=true;x.textContent='Точно удалить?';return}if(!isStaff())return;actS(a=>{const i=a.findIndex(z=>z.id===m.id);if(i>=0)a.splice(i,1)})};
+p.append(x);c.append(p)}
+box.append(c)}
+if(st){const d=mk('details','','tp newt'),f=mk('div','','edit'),er=mk('p','','mute'),nm=mk('input'),rl=mk('input'),iv=mk('input'),ifm=mk('input'),b=mk('button','Добавить сотрудника','btn main');
+nm.placeholder='Ник сотрудника';nm.maxLength=40;nm.setAttribute('aria-label','Ник сотрудника');
+rl.placeholder='Должность (например, Менеджер)';rl.maxLength=40;rl.setAttribute('aria-label','Должность');
+iv.placeholder='Ссылка на ВК (https://…)';iv.setAttribute('aria-label','Ссылка на ВК');
+ifm.placeholder='Ссылка на форумный аккаунт (https://…)';ifm.setAttribute('aria-label','Ссылка на форум');
+b.onclick=()=>{const n=nm.value.trim(),v=iv.value.trim(),w=ifm.value.trim();
+if(!n){er.textContent='Введите ник сотрудника.';return}
+if((v&&!v.startsWith('https://'))||(w&&!w.startsWith('https://'))){er.textContent='Ссылка должна начинаться с https://';return}
+if(!isStaff())return;
+actS(a=>a.push({id:uid(),name:n,role:rl.value.trim()||'Сотрудник',vk:v,forum:w}))};
+f.append(nm,rl,iv,ifm,b,er);d.append(mk('summary','+ Добавить сотрудника'),f);box.append(d)}}
+async function auth(isNew){
+const l=login.value.trim(),p=pass.value,k='lc_user_'+l.toLowerCase();
+if(!l||p.length<6){msg.textContent='Введите логин и пароль не короче 6 символов.';return}
+const h=await hash(k+':'+p),saved=store.get(k);
+if(isNew){
+if(saved){msg.textContent='Такой логин уже занят.';return}
+const nn=nick.value.trim();if(!nn){msg.textContent='Введите ник.';return}
+if(!store.set(k,h)){msg.textContent='Браузер не разрешает сохранить аккаунт.';return}
+store.set('lc_prof_'+l.toLowerCase(),JSON.stringify({nick:nn,since:new Date().toLocaleDateString('ru-RU')}));nick.value='';
+}else if(saved!==h){msg.textContent='Неверный логин или пароль.';return}
+store.set('lc_now',l);pass.value='';msg.textContent='';show(l)}
+reg.onclick=()=>auth(true);enter.onclick=()=>auth(false);
+out.onclick=()=>{view.hidden=true;seen='';store.set('lc_now','');show('')};
+show(store.get('lc_now'));
+
+function route(){
+const all=[...document.querySelectorAll('main>section')];
+const cur=all.find(e=>'#'+e.id===location.hash&&!(e.id==='profiles'&&plink.hidden))||all[0];
+all.forEach(e=>e.hidden=e!==cur);
+document.querySelectorAll('header a.btn').forEach(a=>{if(a.getAttribute('href')==='#'+cur.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body></html>
